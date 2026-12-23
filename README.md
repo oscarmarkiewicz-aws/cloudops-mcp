@@ -208,3 +208,9 @@ The demo volume and Elastic IP existed for about 6 minutes, well under 1 cent. T
 - **boto3 with safe defaults:** pagination everywhere, per-region error handling, readable error messages and capped output.
 - **Least-privilege IAM in Terraform:** a dedicated role with exactly the read actions the tools need, 1-hour sessions and remote state in S3.
 - **Tested without AWS:** 27 pytest tests with moto through an in-memory MCP client, run by GitHub Actions on every push.
+
+---
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).
