@@ -135,7 +135,7 @@ Client and profile examples, with placeholders only:
 
 #### Part 4 — Claude Code
 
-**What I did:** Registered the server in Claude Code for this project only and ran one non-interactive prompt that may use only the cloudops tools. The model called `find_idle_resources`, `get_cost_summary` and `get_resource_inventory`, ranked the Elastic IP first and the volume second, and left the cleanup to me because the tools are read-only. I also called `list_active_alarms` (no alarms in ALARM) and `check_security_basics` once.
+**What I did:** Registered the server in Claude Code for this project only and ran one non-interactive prompt with only the cloudops MCP server loaded. The model called `find_idle_resources`, `get_cost_summary` and `get_resource_inventory`, ranked the Elastic IP first and the volume second, and left the cleanup to me because the tools are read-only. I also called `list_active_alarms` (no alarms in ALARM) and `check_security_basics` once.
 
 | Setting | Value |
 |---|---|
