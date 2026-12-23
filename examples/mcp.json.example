@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cloudops": {
+      "type": "stdio",
+      "command": "<path-to-repo>/.venv/Scripts/cloudops-mcp.exe",
+      "args": [],
+      "env": {
+        "AWS_PROFILE": "cloudops-mcp"
+      }
+    }
+  }
+}

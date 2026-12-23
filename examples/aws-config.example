@@ -1,0 +1,7 @@
+# Add to ~/.aws/config. The role ARN comes from `terraform output role_arn` in infra/.
+# No credentials here: the profile borrows them from source_profile and assumes the read-only role.
+[profile cloudops-mcp]
+role_arn = arn:aws:iam::<account-id>:role/cloudops-mcp-readonly
+source_profile = default
+region = eu-west-3
+duration_seconds = 3600

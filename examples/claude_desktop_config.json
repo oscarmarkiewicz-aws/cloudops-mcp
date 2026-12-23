@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cloudops": {
+      "command": "<path-to-repo>/.venv/Scripts/cloudops-mcp.exe",
+      "args": [],
+      "env": {
+        "AWS_PROFILE": "cloudops-mcp",
+        "CLOUDOPS_DEFAULT_REGION": "eu-west-3"
+      }
+    }
+  }
+}
